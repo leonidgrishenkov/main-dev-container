@@ -12,7 +12,7 @@ inputs:
   version:
     description: Trivy release tag.
     # renovate: datasource=github-releases depName=aquasecurity/trivy
-    default: v0.76.2
+    default: v0.77.0
 
 runs:
   using: composite
