@@ -55,10 +55,10 @@ RUN --mount=type=cache,id=go-build,target=/root/.cache/go-build,sharing=locked \
     # Renovate bumps these `name=package@version` entries (see .github/renovate.json5).
     TOOLS=( \
         direnv=github.com/direnv/direnv/v2@v2.38.2 \
-        lazygit=github.com/jesseduffield/lazygit@v0.66.3 \
+        lazygit=github.com/jesseduffield/lazygit@v0.67.0 \
         fzf=github.com/junegunn/fzf@v0.75.0 \
-        shfmt=mvdan.cc/sh/v3/cmd/shfmt@v3.14.1 \
-        task=github.com/go-task/task/v3/cmd/task@v3.54.0 \
+        shfmt=mvdan.cc/sh/v3/cmd/shfmt@v3.15.0 \
+        task=github.com/go-task/task/v3/cmd/task@v3.55.0 \
     ) && \
     # go install puts native binaries in bin/ but cross-compiled ones in bin/<os>_<arch>/.
     BIN_DIR="${GOPATH}/bin" && \
